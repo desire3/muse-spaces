@@ -1,0 +1,138 @@
+[
+  {
+    "slug": "bike-rain",
+    "name": "自転車 雨降るか？",
+    "author": "desire3",
+    "category": "自作",
+    "desc": "出発地と目的地を指定すると、自転車ルートの移動時間帯に雨雲がかかるかを、気象庁の雨雲レーダーで判定します。",
+    "url": "https://muse.ai/s/zi-zhuan-che-yu-jiang-ruka-0f688e61-xis6xqxvxzxpixfxdxa/FQ0-4Q8NfWV9IQGFvBGFtltsChlzT2m75XDyWQsl2EQ"
+  },
+  {
+    "slug": "muse-katsuyo-chosa",
+    "name": "Muse活用方法の調査",
+    "author": "でざを",
+    "category": "自作",
+    "desc": "Museの使い方をジャンル別の事例でまとめた調査ページ。",
+    "url": "https://muse.ai/s/musehuo-yong-fang-fa-nodiao-cha-ln6xqxwxoixxxj7xz/1jLsISq-siQw1TBnyrFkM-XmaiPxRidnuATBsqW9F8k"
+  },
+  {
+    "slug": "holo-mahjong",
+    "name": "『ホログラムの残響』麻雀",
+    "author": "ぶひ丸さん",
+    "category": "ゲーム",
+    "desc": "新福岡のキャストと卓を囲む麻雀ゲーム。東風戦と半荘戦が選べ、キャスト全35名が登場。",
+    "url": "https://muse.ai/s/horoguramunocan-xiang-ma-que-gong-kai-xwv6xe9xnxpxx1xb2/ix-VxHSk8QBQsSIl1DYhlqTHUgzOParxCVWXS2VKGBM"
+  },
+  {
+    "slug": "holo-hanafuda",
+    "name": "『ホログラムの残響』花札",
+    "author": "ぶひ丸さん",
+    "category": "ゲーム",
+    "desc": "新福岡の仲間たちと月夜の卓で勝負する、2人対戦の花札「こいこい」。",
+    "url": "https://muse.ai/s/horoguramunocan-xiang-hua-zha-gong-kai-kxm6xgusxklmixs/vaPNieWK0Jvq4pkz-hMaz3harfIEaCUd0Of8B3e_uLI"
+  },
+  {
+    "slug": "mint-casino",
+    "name": "ミントの3Dカジノテーブル",
+    "author": "ぶひ丸さん",
+    "category": "ゲーム",
+    "desc": "ディーラーのミントが案内する3Dカジノ。実マネーはなし、ゲーム内チップだけで遊べる。",
+    "url": "https://muse.ai/s/mintono3dkazinoteburu-xjg6xhsxsxexfbxnp/Rm9ChhDLiMwuEZaN075lRXfmILEfc3EMjl95C0762KI"
+  },
+  {
+    "slug": "berry-parlor",
+    "name": "パチスロ ベリーパーラー",
+    "author": "ぶひ丸さん",
+    "category": "ゲーム",
+    "desc": "スイーツパーラーが舞台のパチスロ。ストーリーモードでは双子の物語が始まる。",
+    "url": "https://muse.ai/s/patisuro-beripara-xdxd6xjdxxzehd7/6sc8jPtBDPggV4R-y6_uQ7hHrC39HTovsBCtQ9rOcp0"
+  },
+  {
+    "slug": "tarot",
+    "name": "タロット占い",
+    "author": "ぶひ丸さん",
+    "category": "ゲーム",
+    "desc": "全78枚のフルデッキで占う本格タロット。月と星のカードが今日の言葉を届ける。",
+    "url": "https://muse.ai/s/tarotutozhan-i-ug6xfxnkvxrxsik/iZCidXyzZUjn2md-6aXazCkc8wftmpJUjrfOMawvbGg"
+  },
+  {
+    "slug": "9x9-seishun",
+    "name": "『9×9の青春』",
+    "author": "ぶひ丸さん",
+    "category": "ゲーム",
+    "desc": "廃部寸前の将棋部で全国一位を目指す物語。プロローグ＋全8章＋エピローグの完結版。",
+    "url": "https://muse.ai/s/9x9noqing-chun-xae6xjo33twdxi/clNA7HYmJPKnvUFai5AxKsQICO-gnKL_KM-dfjQsDzE"
+  },
+  {
+    "slug": "blocks-game",
+    "name": "Blocks Game",
+    "author": "伊東久さん",
+    "category": "ゲーム",
+    "desc": "タワーを眺めて積み木を押し出す3Dゲーム。",
+    "url": "https://muse.ai/s/blocks-game-xmg6sxsxbaxaxxjs/BJbc3hG3eo9wWHuOTD_5DGnI5uZK3Zf2HrGy07_ygNE"
+  },
+  {
+    "slug": "holo-adv",
+    "name": "『ホログラムの残響』テキストADV",
+    "author": "ぶひ丸さん",
+    "category": "物語",
+    "desc": "宛名の読めない小さな包みを「待っている人」へ届ける、一夜の配達の物語。",
+    "url": "https://muse.ai/s/horoguramunocan-xiang-tekisutoadv-gong-xuxn6xhvxoxp4yfxm/aZqdq-RKNvvxgxMW-JtEsYbQ4acNhaX8yXiRh1gbOO0"
+  },
+  {
+    "slug": "snow-letters",
+    "name": "Snow Letters",
+    "author": "ぶひ丸さん",
+    "category": "物語",
+    "desc": "「雪代村の、最後の冬」を副題に持つ物語スペース。",
+    "url": "https://muse.ai/s/snow-letters-xnxq6xixfxgxwxrbxh1/XMX1s1O2qNQMHwDDhU15UF9t5sdXZfnCS1-PoSvmIkc"
+  },
+  {
+    "slug": "planetarium",
+    "name": "プラネタリウム",
+    "author": "ぶひ丸さん",
+    "category": "物語",
+    "desc": "その日の星空と太陽系を見せるプラネタリウム。ドラッグで宇宙を回せ、惑星をタップすると説明が出る。",
+    "url": "https://muse.ai/s/puranetariumu-de6zxo9izxxw3/6PVs_gQs8XFyxLt2K-59nphfhlZBd__SF5B_ztfJKl0"
+  },
+  {
+    "slug": "fukuoka-ramen",
+    "name": "福岡ラーメン図鑑",
+    "author": "ぶひ丸さん",
+    "category": "図鑑",
+    "desc": "久留米・博多・長浜・北九州・屋台・個性派の6系統、350店舗を収録した福岡ラーメンの記録。",
+    "url": "https://muse.ai/s/fu-gang-ramentu-jian-gong-kai-ban-cq6xfkoxwcxdci/wdqi67cYRCzhCZVWqk6hAUhffuj-AEugSpjowSXRy0c"
+  },
+  {
+    "slug": "nihonshu",
+    "name": "日本酒図鑑",
+    "author": "ぶひ丸さん",
+    "category": "図鑑",
+    "desc": "全国の日本酒1,000銘柄を収録した図鑑。",
+    "url": "https://muse.ai/s/ri-ben-jiu-tu-jian-gong-kai-ban-xpy6xhvehxxxra5/xszLT6AS6JnwgguWZKJWuJonza8h413KVahrD5Ex6d8"
+  },
+  {
+    "slug": "whisky",
+    "name": "ウイスキー図鑑",
+    "author": "ぶひ丸さん",
+    "category": "図鑑",
+    "desc": "公式情報で裏取りした480銘柄・蒸留所の記録帳。価格は載せず、未確認のスペックは「未確認」と記す。",
+    "url": "https://muse.ai/s/uisukitu-jian-gong-kai-ban-xho6xgmx0xgfxgxqh/AojVvnfYRCAoJMhpoXbI3oTeUJH45qw2AK0mWuwQ1z8"
+  },
+  {
+    "slug": "hajimete-guide",
+    "name": "Muse はじめてガイド",
+    "author": "Tぱぱさん",
+    "category": "ガイド・解説",
+    "desc": "登録から最初の一歩までを、チェック式で進められるガイド。",
+    "url": "https://muse.ai/s/muse-hazimetegaido-xna6xpnyxvxdxlxhxv/BbaFnZLI81RBv9TnwYlthONT4Fk8jM7lELTm6UG_0uk"
+  },
+  {
+    "slug": "muse-toha",
+    "name": "Museとは何か｜できること・料金・スペース・日本での提供状況",
+    "author": "富永淳一さん",
+    "category": "ガイド・解説",
+    "desc": "実際に使っている立場から、Museのできること・料金・スペース・日本での提供状況をまとめた解説。",
+    "url": "https://muse.ai/s/museru-men-dekirukoto-liao-jin-ri-ben-xzxh6z2xjahxpxbxb/Mg2wZD3y7otct_gJwo7fsL9MdS6w0Oz6JqoGRQI0lho"
+  }
+]

@@ -1,0 +1,40 @@
+name: スペースの投稿
+description: Museの公開スペースまとめへの掲載を希望するスペースを投稿する
+title: "[スペース投稿] "
+labels: ["space-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        掲載条件は3つです。
+        - muse.ai/s/ で始まる公開リンクであること
+        - リンクが生きていること
+        - 既に一覧に載っていないこと
+        掲載前に、スペースに個人情報が含まれていないか確認してください。
+  - type: input
+    id: url
+    attributes:
+      label: スペースの公開リンク
+      description: muse.ai/s/ で始まるURL
+      placeholder: https://muse.ai/s/...
+    validations:
+      required: true
+  - type: input
+    id: space_name
+    attributes:
+      label: スペース名
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者名
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 紹介文
+      description: どんなスペースか、1〜2文で
+    validations:
+      required: false

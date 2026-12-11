@@ -134,5 +134,13 @@
     "category": "ガイド・解説",
     "desc": "実際に使っている立場から、Museのできること・料金・スペース・日本での提供状況をまとめた解説。",
     "url": "https://muse.ai/s/museru-men-dekirukoto-liao-jin-ri-ben-xzxh6z2xjahxpxbxb/Mg2wZD3y7otct_gJwo7fsL9MdS6w0Oz6JqoGRQI0lho"
+  },
+  {
+    "slug": "zhi-an-tietuka",
+    "name": "東京都治安チェッカー",
+    "author": "でざを",
+    "category": "自作",
+    "desc": "警視庁のオープンデータを使い、東京都の市区町村・町丁目ごとの犯罪認知件数と人口あたりの犯罪率を地図で確認できるスペースです。",
+    "url": "https://muse.ai/s/zhi-an-tietuka-axp6xtxqu0bxdqk/2hYxVwyJWvVHALroDgofkmpUTOuOeIUSh6gPf1Uk2s0"
   }
 ]
